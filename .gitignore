@@ -1,0 +1,14 @@
+.venv/
+venv/
+build/
+dist/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+*.spec
+.env
+*.log
+.idea/
+.vscode/*
+!.vscode/settings.json
+.DS_Store
